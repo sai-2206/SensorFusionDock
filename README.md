@@ -121,3 +121,11 @@ Compress all `*.gbr`, `*.gbrjob`, and `*.drl` files into a single `.zip` archive
 kicad-cli pcb export gerbers --board-plot-params --output . SensorFusionDock.kicad_pcb
 kicad-cli pcb export drill --excellon-separate-th --output ./ SensorFusionDock.kicad_pcb
 ```
+
+---
+
+## License
+
+Copyright (c) 2026 sai-2206
+
+This hardware design and accompanying fabrication files are licensed under the **CERN Open Hardware Licence Version 2 - Permissive (`CERN-OHL-P-2.0`)**. See [LICENSE](LICENSE) for the full license text.
