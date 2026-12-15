@@ -1,0 +1,26 @@
+# KiCad local history, backups, and session state
+.history/
+*-backups/
+*_backups/
+*.kicad_prl
+*.lck
+*.bak
+*.000
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+fp-info-cache
+
+# KiCad generated temporary / report / netlist files
+*.xml
+*.net
+*.rpt
+*.ses
+*.dsn
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
